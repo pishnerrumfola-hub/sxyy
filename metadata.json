@@ -1,0 +1,6 @@
+{
+  "name": "和差倍数学大冒险",
+  "description": "面向3-6年级学生的机器人主题数学闯关游戏，训练和差倍逻辑思维。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
